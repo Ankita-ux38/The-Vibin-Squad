@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmbuQuick</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+  <header>
+    <h1>AmbuQuick 🚑</h1>
+    <p>Call us: +1-234-567-890</p>
+  </header>
+
+  <div class="container">
+    <div class="sidebar left">
+      <h3>Nearby Ambulances</h3>
+      <ul id="ambulanceList"></ul>
+    </div>
+
+    <div id="home" class="screen active">
+      <div id="map"></div>
+      <div class="buttons">
+        <button id="bookBtn">Book Ambulance</button>
+        <button id="sosBtn">SOS</button>
+      </div>
+    </div>
+
+    <div class="sidebar right">
+      <h3>Nearby Hospitals</h3>
+      <ul id="hospitalList"></ul>
+    </div>
+  </div>
+
+  <!-- Booking Screen -->
+  <div id="bookingScreen" class="screen">
+    <h2>Ambulance Booked!</h2>
+    <p>Status: Confirmed</p>
+    <p>Driver: John Doe</p>
+    <p>Vehicle: SUV Ambulance</p>
+    <p>ETA: 8 mins</p>
+    <button id="backHomeBtn1">Back</button>
+  </div>
+
+  <!-- SOS Screen -->
+  <div id="sosScreen" class="screen">
+    <h2>SOS Activated!</h2>
+    <p>Sending alert in <span id="countdown">10</span> seconds...</p>
+    <button id="cancelSOSBtn">Cancel SOS</button>
+  </div>
+
+  <!-- SOS Sent Screen -->
+  <div id="sosSentScreen" class="screen">
+    <h2>Help is on the way!</h2>
+    <p>Your location has been shared with the nearest emergency response team.</p>
+    <button id="backHomeBtn2">Back</button>
+  </div>
+
+  <footer>
+    <p>Download our app:</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Play Store" class="store-badge">
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
